@@ -41,18 +41,19 @@ See the below directory structure for more details regarding the purpose of each
 # Directory Structure
 
 ## Simulink
-
+```
 PID_model.slx                      : PID baseline model
 model.slx                          : MRAC baseline model
 model_disturbance.slx              : MRAC model with disturbance
-
+```
 ## MATLAB
-
+```
 analyze_simulink_performance.m     : analyzes data from Simulink models to generate graphs with performance metrics
 analyze_performance.m              : calculates standard and robustness metrics 
 calculate_performance_metrics.m    : timing, error and control effort metrics
 display_metrics_table.m            : formats and prints table of metrics
 performance_helper_functions.m     : general helper function iterations
 plot_performance_with_metrics.m    : generates plots from analyzed data
+```
 
 
