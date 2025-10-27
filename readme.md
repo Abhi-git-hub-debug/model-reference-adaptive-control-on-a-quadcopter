@@ -1,4 +1,8 @@
-introduction
+# Introduction
+
+This project focuses on the design and implementation of a model-reference adaptive control (MRAC) system for a quadcopter. The aim is to develop a learning-type controller capable of adapting in real time to ensure that the quadcopter’s dynamics track a predeЙned reference model, even in the presence of modelling uncertainties or external disturbances. 
+
+The performance of the MRAC controller will be evaluated by comparing the quadcopter’s actual response to the reference model under various test conditions in simulation using MATLAB/Simulink. The project aims to demonstrate the potential of adaptive control to improve stability, robustness, and tracking performance in underactuated aerial systems such as quadcopters, particularly when accurate plant models are not available. 
 
 # Software
 
